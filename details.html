@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore detailed product information for our protein powders, bars, and shakes.">
+    <title>Details | Protein Shop</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-lightning-charge-fill"></i> Protein Shop
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="details.html">Details</a></li>
+                    <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="hero-section" style="padding: 3rem 0;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Product Details</h2>
+                <p>Everything you need to know about our top-selling protein supplements.</p>
+                <div class="accent-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARDS GRID (6 Cards — Album / Pricing Style) -->
+    <section style="padding: 3rem 0 5rem;">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Card 1: Whey Protein Isolate -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card">
+                        <img src="images/whey-protein.png" class="card-img-top" alt="Whey Protein Isolate" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <span class="badge-category">Protein Powder</span>
+                            <h5 class="card-title">Whey Protein Isolate</h5>
+                            <p class="card-text">
+                                Ultra-pure whey isolate with 25g protein per scoop. Micro-filtered 
+                                for fast absorption. Available in Chocolate, Vanilla, and Cookies & Cream.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="price">$39.99</span>
+                                <div>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-half text-warning"></i>
+                                    <small class="text-muted ms-1">(4.8)</small>
+                                </div>
+                            </div>
+                            <a href="checkout.html" class="btn btn-brand w-100 mt-3">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Barebells Chocolate Bars -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card">
+                        <img src="images/barebells.png" class="card-img-top" alt="Barebells Chocolate Dough Protein Bars" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <span class="badge-category">Protein Bars</span>
+                            <h5 class="card-title">Barebells Chocolate Bars</h5>
+                            <p class="card-text">
+                                20g protein, no added sugar. Rich chocolate coating with a creamy center. 
+                                Tastes like a candy bar but with clean macros. 12-pack box.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="price">$24.99</span>
+                                <div>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <small class="text-muted ms-1">(5.0)</small>
+                                </div>
+                            </div>
+                            <a href="checkout.html" class="btn btn-brand w-100 mt-3">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Vanilla Protein Shake -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card">
+                        <img src="images/vanilla-shake.png" class="card-img-top" alt="Vanilla Protein Shake" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <span class="badge-category">Ready-To-Drink</span>
+                            <h5 class="card-title">Vanilla Protein Shake</h5>
+                            <p class="card-text">
+                                Smooth grab-and-go vanilla shake with 30g protein per bottle. 
+                                Inspired by Nurri and Member's Mark. No blender needed. 12-pack.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="price">$29.99</span>
+                                <div>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <small class="text-muted ms-1">(4.9)</small>
+                                </div>
+                            </div>
+                            <a href="checkout.html" class="btn btn-brand w-100 mt-3">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Plant-Based Protein -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card">
+                        <img src="images/plant-protein.png" class="card-img-top" alt="Plant-Based Protein Blend" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <span class="badge-category">Vegan</span>
+                            <h5 class="card-title">Plant-Based Protein Blend</h5>
+                            <p class="card-text">
+                                Pea and brown rice protein blend with 22g per scoop. 100% vegan, 
+                                soy-free, and dairy-free. Smooth chocolate peanut butter flavor.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="price">$34.99</span>
+                                <div>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star text-warning"></i>
+                                    <small class="text-muted ms-1">(4.5)</small>
+                                </div>
+                            </div>
+                            <a href="checkout.html" class="btn btn-brand w-100 mt-3">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5: Casein Protein -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card">
+                        <img src="images/casein-protein.png" class="card-img-top" alt="Casein Protein Powder" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <span class="badge-category">Slow Release</span>
+                            <h5 class="card-title">Casein Protein Powder</h5>
+                            <p class="card-text">
+                                Slow-digesting micellar casein for overnight muscle recovery. 
+                                24g protein per scoop. Take before bed for sustained amino acid delivery.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="price">$42.99</span>
+                                <div>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-half text-warning"></i>
+                                    <small class="text-muted ms-1">(4.7)</small>
+                                </div>
+                            </div>
+                            <a href="checkout.html" class="btn btn-brand w-100 mt-3">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6: Creatine + Protein Bundle -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card">
+                        <img src="images/creatine-stack.png" class="card-img-top" alt="Protein and Creatine Stack" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <span class="badge-category">Bundle Deal</span>
+                            <h5 class="card-title">Protein + Creatine Stack</h5>
+                            <p class="card-text">
+                                The ultimate muscle-building stack. Whey Protein Isolate paired with 
+                                pure Creatine Monohydrate. Save 20% when you buy together.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="price">$54.99</span>
+                                <div>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <small class="text-muted ms-1">(4.9)</small>
+                                </div>
+                            </div>
+                            <a href="checkout.html" class="btn btn-brand w-100 mt-3">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container text-center">
+            <p class="mb-1">&copy; 2026 Protein Shop. All rights reserved.</p>
+            <p>
+                <a href="index.html">Home</a> &middot;
+                <a href="products.html">Products</a> &middot;
+                <a href="details.html">Details</a> &middot;
+                <a href="checkout.html">Checkout</a> &middot;
+                <a href="login.html">Login</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
